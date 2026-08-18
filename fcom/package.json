@@ -1,0 +1,13 @@
+{
+  "name": "fcom-triage",
+  "version": "1.0.0",
+  "description": "FluentCommunity community-meta triage -> FluentBoards kanban automation, powered by local Claude Code",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dry": "node index.js --dry-run"
+  }
+}
